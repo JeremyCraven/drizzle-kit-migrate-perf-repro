@@ -1,0 +1,19 @@
+{
+  "name": "drizzle-kit-migrate-perf-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Repro for https://github.com/drizzle-team/drizzle-orm/issues/5777",
+  "scripts": {
+    "generate-schema": "tsx scripts/generate-schema.ts",
+    "regen-migrations": "tsx scripts/regen-migrations.ts",
+    "add-branching": "tsx scripts/add-branching.ts",
+    "check": "drizzle-kit check"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "drizzle-kit": "1.0.0-rc.2",
+    "drizzle-orm": "1.0.0-rc.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

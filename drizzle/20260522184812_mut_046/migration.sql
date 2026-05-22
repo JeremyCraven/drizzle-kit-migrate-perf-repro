@@ -1,0 +1,1 @@
+ALTER TABLE "table_045" ADD COLUMN "col_10" uuid NOT NULL;
